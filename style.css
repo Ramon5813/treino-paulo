@@ -1,0 +1,79 @@
+body {
+  font-family: 'Arial Black', Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  color: #ffffff; /* texto branco para contraste */
+  
+  /* Fundo SOAD */
+  background: url('soad-bg.jpg') no-repeat center center fixed;
+  background-size: cover;
+}
+
+.container {
+  max-width: 500px;
+  margin: 30px auto;
+  padding: 20px;
+  background: rgba(0, 0, 0, 0.85); /* container escuro */
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.7);
+}
+
+h1, h2, h3 {
+  color: #ff0000; /* vermelho SOAD */
+  text-align: center;
+  text-shadow: 2px 2px 6px #000; /* sombra escura */
+}
+
+.menu {
+  list-style: none;
+  padding: 0;
+}
+
+.menu li {
+  margin: 10px 0;
+  text-align: center;
+}
+
+.menu a {
+  background: #111; /* fundo escuro */
+  color: #ff0000; /* texto vermelho */
+  padding: 12px 20px;
+  display: inline-block;
+  width: 80%;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: bold;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.7);
+  transition: transform 0.2s ease, background-color 0.2s ease, color 0.2s ease;
+}
+
+.menu a:hover {
+  background-color: #333;
+  color: #ffffff; /* texto branco ao passar o mouse */
+  transform: scale(1.05);
+}
+
+label {
+  display: block;
+  margin: 8px 0;
+}
+
+input[type="checkbox"] {
+  margin-right: 8px;
+  accent-color: #ff0000; /* checkbox vermelho */
+}
+
+.voltar {
+  display: block;
+  margin-top: 20px;
+  text-align: center;
+  text-decoration: none;
+  color: #ff0000; /* vermelho SOAD */
+  font-weight: bold;
+  text-shadow: 1px 1px 3px #000;
+}
+
+.voltar:hover {
+  text-decoration: underline;
+  color: #ffffff; /* muda para branco ao passar o mouse */
+}
